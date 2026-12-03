@@ -2,3 +2,18 @@ node_modules/
 build/
 dist/
 package.zip
+
+# standard (projects restructure)
+.env
+.env.*
+.dev.vars
+.wrangler/
+.shopify/
+.react-router/
+*.pem
+*.key
+secrets/
+.forge/
+*.log
+__pycache__/
+*.pyc
